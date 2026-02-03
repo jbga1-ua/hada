@@ -1,1 +1,8 @@
-﻿
+﻿P1. ¿Qué crees que significa la opción -n en el comando revert? 
+  -n es para que no haga el commit automaticamnte
+ 
+P2. ¿Qué cambios se han producido al ejecutar el comando reset?
+Ha reestablecido al ultimo commit realizado 
+
+P3. ¿Qué diferencias observas entre revert y reset?
+Reset rebobina y va al commit indicado borrando los intermedios mientras que  revert no borra sino que crea un nuevo commit revirtiendo el anterior

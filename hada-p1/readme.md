@@ -9,3 +9,6 @@ Ha reestablecido al ultimo commit realizado
 
 P3. ¿Qué diferencias observas entre revert y reset?
 Reset rebobina y va al commit indicado borrando los intermedios mientras que  revert no borra sino que crea un nuevo commit revirtiendo el anterior
+
+P4. ¿Qué diferencias observas entre merge y rebase?
+Merge añade un commit para conectar las dos ramas mientras que rebase mueve y crea los commits  en la otra rama

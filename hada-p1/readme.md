@@ -1,4 +1,7 @@
-﻿P1. ¿Qué crees que significa la opción -n en el comando revert? 
+﻿Practica 1a: Uso de git
+Autor: José Bryan Garcia Alacid
+
+P1. ¿Qué crees que significa la opción -n en el comando revert? 
   -n es para que no haga el commit automaticamnte
  
 P2. ¿Qué cambios se han producido al ejecutar el comando reset?
